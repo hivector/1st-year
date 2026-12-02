@@ -14,7 +14,7 @@ documentButtons.forEach(function(button) {
 
         const pdfPath = button.dataset.pdf;
 
-        pdfViewer.src = encodeURI(pdfPath);
+        showPdf(encodeURI(pdfPath));
 
         pdfTitle.textContent = button.textContent.trim();
 
@@ -23,7 +23,7 @@ documentButtons.forEach(function(button) {
         downloadButton.hidden = false;
 
         // Jump to the PDF viewer
-        pdfSection.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (canEmbedPdf) pdfSection.scrollIntoView({ behavior: "smooth", block: "start" });
 
     });
 

@@ -38,7 +38,7 @@ for (let branch in timetables) {
 
         const pdfPath = encodeURI(timetables[branch]);
 
-        pdfViewer.src = pdfPath;
+        showPdf(pdfPath);
         pdfTitle.textContent = branch + " Timetable";
         downloadButton.href = pdfPath;
         downloadButton.hidden = false;
@@ -50,7 +50,7 @@ for (let branch in timetables) {
         });
 
         // Jump to the PDF viewer
-        pdfSection.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (canEmbedPdf) pdfSection.scrollIntoView({ behavior: "smooth", block: "start" });
 
         });
 

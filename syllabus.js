@@ -22,7 +22,7 @@ subjectButtons.forEach(function(button) {
 
         const pdfPath = button.dataset.pdf;
 
-        pdfViewer.src = encodeURI(pdfPath);
+        showPdf(encodeURI(pdfPath));
 
         pdfTitle.textContent = button.textContent;
 
@@ -35,7 +35,7 @@ subjectButtons.forEach(function(button) {
         if (slug) pyqLink.href = "pyq.html#" + slug;
 
         // Jump to the PDF viewer
-        document.querySelector(".pdf-section").scrollIntoView({ behavior: "smooth", block: "start" });
+        if (canEmbedPdf) document.querySelector(".pdf-section").scrollIntoView({ behavior: "smooth", block: "start" });
 
 
     });

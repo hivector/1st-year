@@ -389,13 +389,13 @@ function displayPapers() {
 
                 const pdfPath = encodeURI(entry.path);
 
-                pdfViewer.src = pdfPath;
+                showPdf(pdfPath);
                 pdfTitle.textContent = entry.fileName.replace(/\.pdf(\.pdf)?$/i, "");
                 downloadButton.href = pdfPath;
                 downloadButton.hidden = false;
 
                 // Jump to the PDF viewer
-                document.querySelector(".pdf-section").scrollIntoView({ behavior: "smooth", block: "start" });
+                if (canEmbedPdf) document.querySelector(".pdf-section").scrollIntoView({ behavior: "smooth", block: "start" });
 
                 selectedPath = entry.path;
 
