@@ -106,7 +106,7 @@ main {
     margin-bottom: 14px;
 }
 
-.hero h2 {
+.hero h1 {
     font-size: clamp(52px, 9.2vw, 118px);
     font-weight: 800;
     line-height: 1.02;
