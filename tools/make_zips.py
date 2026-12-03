@@ -12,7 +12,7 @@ import os
 import re
 import zipfile
 
-JS_FILE = "pyq.js"
+JS_FILE = "assets/js/pyq.js"
 OUT_DIR = os.path.join("pyq", "zips")
 
 # Fixed timestamp so rebuilding never changes the ZIP by itself

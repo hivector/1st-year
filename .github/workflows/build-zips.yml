@@ -9,8 +9,8 @@ on:
     paths:
       - "pyq/*.pdf"
       - "pyq/**/*.pdf"
-      - "pyq.js"
-      - "make_zips.py"
+      - "assets/js/pyq.js"
+      - "tools/make_zips.py"
 
 permissions:
   contents: write
@@ -26,7 +26,7 @@ jobs:
           python-version: "3.x"
 
       - name: Build ZIPs
-        run: python make_zips.py
+        run: python tools/make_zips.py
 
       - name: Commit updated ZIPs
         run: |
