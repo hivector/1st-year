@@ -6,7 +6,10 @@ const papers = {
         "pyq/applied chem/applied chem dec_2022.pdf",
         "pyq/applied chem/applied chem may_2024.pdf",
         "pyq/applied chem/applied chem dec_ 2023.pdf",
-        "pyq/applied chem/applied chem june_2023.pdf"
+        "pyq/applied chem/applied chem june_2023.pdf",
+        "pyq/applied chem/applied chem april_2026.pdf",
+        "pyq/applied chem/applied chem may_2025.pdf",
+        "pyq/applied chem/applied chem dec_2025.pdf"
     ],
 
     "Applied Physics": [
